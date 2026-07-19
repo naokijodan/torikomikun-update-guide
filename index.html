@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>とりこみ君アップデート手順（再有効化・みちゃった君機能の追加）</title>
+<style>
+  :root {
+    --main: #e8590c;
+    --accent: #2b8a3e;
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --text: #333333;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.9;
+  }
+  .container { max-width: 900px; margin: 0 auto; padding: 24px 16px 80px; }
+  header {
+    background: linear-gradient(135deg, var(--main), #f08c00);
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 0 0 16px 16px;
+  }
+  header h1 { font-size: 1.6em; margin-bottom: 12px; }
+  header p { font-size: 1em; opacity: 0.95; }
+  .notice {
+    background: #fff3bf;
+    border-left: 6px solid #f59f00;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 28px 0;
+  }
+  .notice strong { color: #e67700; }
+  .step {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin: 32px 0;
+    overflow: hidden;
+  }
+  .step-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 22px;
+    background: #fff4e6;
+    border-bottom: 2px solid #ffd8a8;
+  }
+  .step-number {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--main);
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step-header h2 { font-size: 1.15em; color: #d9480f; }
+  .step-body { padding: 22px; }
+  .step-body p { margin-bottom: 14px; }
+  .step-body img {
+    width: 100%;
+    max-width: 100%;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-top: 8px;
+  }
+  .point {
+    background: #e6fcf5;
+    border-left: 6px solid var(--accent);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+  }
+  .point strong { color: var(--accent); }
+  .btn-label {
+    display: inline-block;
+    background: #495057;
+    color: #fff;
+    border-radius: 6px;
+    padding: 2px 10px;
+    font-size: 0.92em;
+  }
+  .btn-label.green { background: var(--accent); }
+  .btn-label.orange { background: var(--main); }
+  .btn-label.purple { background: #6741d9; }
+  footer {
+    text-align: center;
+    margin-top: 48px;
+    color: #868e96;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>とりこみ君アップデート手順</h1>
+  <p>拡張機能の再有効化と、新しく追加された「みちゃった君機能」の設定方法</p>
+</header>
+
+<div class="container">
+
+  <div class="notice">
+    <strong>今回のアップデートについて</strong><br>
+    とりこみ君のアップデートで、<strong>みちゃった君機能（閲覧履歴・既読マーク）</strong>がとりこみ君本体に追加されました。<br>
+    新しい機能のために追加の許可が必要となるため、アップデート後は<strong>とりこみ君が一時的に無効化</strong>されます。以下の手順で再有効化と設定を行ってください。
+  </div>
+
+  <!-- STEP 1 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">1</div>
+      <h2>拡張機能ページで、とりこみ君が無効になっていることを確認</h2>
+    </div>
+    <div class="step-body">
+      <p>Chromeのアドレスバーに <strong>chrome://extensions</strong> と入力して拡張機能ページを開きます。</p>
+      <p>アップデート後は、とりこみ君の右下のスイッチが<strong>オフ（無効）</strong>になっています。矢印の位置のスイッチをクリックしてください。</p>
+      <img src="images/01.png" alt="拡張機能ページでとりこみ君のスイッチがオフになっている画面">
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">2</div>
+      <h2>「再度有効にする」をクリック</h2>
+    </div>
+    <div class="step-body">
+      <p>スイッチをクリックすると、「とりこみ君の最新バージョンは、さらに許可が必要なため無効になっています。」という確認画面が表示されます。</p>
+      <p><span class="btn-label green">再度有効にする</span> をクリックしてください。これで、とりこみ君が再び使えるようになります。</p>
+      <img src="images/02.png" alt="再度有効にするボタンの確認画面">
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">3</div>
+      <h2>とりこみ君の設定で「みちゃった君機能」をオンにする</h2>
+    </div>
+    <div class="step-body">
+      <p>とりこみ君の設定画面を開き、下の方にある <strong>「みちゃった君機能（閲覧履歴・既読マーク）」</strong> のスイッチをオンにします。</p>
+      <div class="point">
+        <strong>みちゃった君機能とは</strong><br>
+        メルカリ等で一度見た商品に既読マークを付ける機能です。初期状態では無効になっています。スイッチを切り替えた後、対象サイトのページを再読み込みすると反映されます。
+      </div>
+      <img src="images/03.png" alt="みちゃった君機能のスイッチの場所">
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">4</div>
+      <h2>「設定を保存」をクリック</h2>
+    </div>
+    <div class="step-body">
+      <p>スイッチをオンにしたら、画面下の <span class="btn-label purple">設定を保存</span> を必ずクリックしてください。保存しないと設定が反映されません。</p>
+      <img src="images/04.png" alt="設定を保存ボタンの場所">
+    </div>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">5</div>
+      <h2>単体の「みちゃった君」から履歴をエクスポート</h2>
+    </div>
+    <div class="step-body">
+      <p>これまで単体の「みちゃった君」拡張機能を使っていた方は、今までの閲覧履歴をとりこみ君に引き継げます。</p>
+      <p>単体のみちゃった君を開き、<span class="btn-label">エクスポート</span> をクリックして履歴のCSVファイルを保存してください。</p>
+      <div class="point">
+        <strong>ポイント</strong><br>
+        画面の「登録済み」の件数（この例では59,447件）が、今まで貯めてきた閲覧履歴の数です。
+      </div>
+      <img src="images/05.png" alt="単体みちゃった君のエクスポートボタン">
+    </div>
+  </div>
+
+  <!-- STEP 6 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">6</div>
+      <h2>とりこみ君に履歴CSVを読み込む</h2>
+    </div>
+    <div class="step-body">
+      <p>とりこみ君の設定画面に戻り、<span class="btn-label green">みちゃった君の履歴CSVを読み込む</span> をクリックして、手順5で保存したCSVファイルを選択します。</p>
+      <div class="point">
+        <strong>ポイント</strong><br>
+        同じ商品IDが両方にある場合は、新しい方の記録が採用されます。
+      </div>
+      <img src="images/06.png" alt="みちゃった君の履歴CSVを読み込むボタン">
+    </div>
+  </div>
+
+  <!-- STEP 7 -->
+  <div class="step">
+    <div class="step-header">
+      <div class="step-number">7</div>
+      <h2>件数を確認して引き継ぎ完了</h2>
+    </div>
+    <div class="step-body">
+      <p>読み込みが終わると、とりこみ君側の「登録済み」の件数が、単体みちゃった君と同じ件数（この例では59,447件）になります。これで履歴の引き継ぎは完了です。</p>
+      <img src="images/07.png" alt="とりこみ君側で登録済み件数が引き継がれた画面">
+    </div>
+  </div>
+
+  <!-- 併用の注意 -->
+  <div class="notice">
+    <strong>引き継ぎ後の注意</strong><br>
+    単体の「みちゃった君」拡張機能と併用すると、マークや履歴が二重になることがあります。とりこみ君のみちゃった君機能をオンにした後は、<strong>単体のみちゃった君を無効化</strong>することをおすすめします（拡張機能ページで、みちゃった君のスイッチをオフにするだけです）。
+  </div>
+
+  <footer>
+    とりこみ君アップデート手順（2026年7月）
+  </footer>
+
+</div>
+
+</body>
+</html>
